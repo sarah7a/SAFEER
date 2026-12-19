@@ -58,5 +58,4 @@ Ask the following question as a student and then as an investor. Compare how the
 This public repository introduces SAFEER and links to the live experience. It does not contain the website’s source code.
 
 **Concept and development** — SAFEER Team [Sarah Al-Muhaymid, Noura Al Saqr, Shahad Al Osaimi, Raydaa Al-Otaibi and Joud Al-Harthi]
-
 **Contact** — [safeerinfo5@gmail.com](mailto:safeerinfo5@gmail.com)

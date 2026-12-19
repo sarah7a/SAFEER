@@ -37,7 +37,7 @@
 
 **The smart media identity for every story**
 
-SAFEER is a Saudi media project created and developed by the SAFEER Team in 2026. It serves as an AI-powered spokesperson for organizations at exhibitions and conferences, introducing their projects and answering visitors’ questions using information each organization has approved.
+SAFEER is a Saudi media project created and developed by the SAFEER Team in 2026. It serves as an AI-powered spokesperson for organizations at exhibitions and conferences, introducing their projects and answering visitors’ questions based on information approved by the organization.
 
 At a busy booth, an interested visitor may leave before anyone can answer their question. SAFEER gives visitors a way to start a conversation tailored to their interests while keeping the organization’s voice and message consistent.
 
